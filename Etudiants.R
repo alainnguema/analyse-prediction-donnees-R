@@ -1,12 +1,7 @@
 ##############################
-# Exemples de programmes R
-# Chapitre 4
-# Deuxième partie:
 # Représentations multivariées
 ##############################
 
-# 4.1 Principales fonctions graphiques 
-#     (graphes multivariés ici)
 
 classe<-read.csv("QuestionnaireNEW.csv", na.strings="",stringsAsFactors=F)
 colnames(classe)<-c("Date","Sexe","Taille","Taille_mere","Taille_pere",

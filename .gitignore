@@ -1,0 +1,34 @@
+
+---
+
+a
+.Rauserdataets R
+# Projets Rj.user/
+*.Rproj
+
+#proj
+
+#n de sessionnées de sessionerojr
+.R.user
+.Rr.user
+.Rj.user.usered/sharedtks/*
+.Rebooks/*
+.Roj.userharedtks/pathspathsRj.userproj.userharedoks/notebooksdiceshiers temporaires Fichiers temporaires
+*.
+
+#p Raps et sortiesports et sortiestemporaires
+*.ossierstie sortie potentsput
+outputts/
+results//
+results/plots/
+ures/
+plots/
+ichiersWindows
+Thumbssdb.db
+ehmbs.dbthumbs.dbini
+Desktop.ini
+# FichierscOS système macOScas oùt le projetirculeore
+.DS_Storeble
+.AppleDoubleOverrideNodethon Python projet évolue)
+node_modules/ue)
+node_modules/nv/
